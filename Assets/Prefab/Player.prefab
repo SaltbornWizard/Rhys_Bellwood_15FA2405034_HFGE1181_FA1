@@ -69,7 +69,7 @@ Camera:
   far clip plane: 1000
   field of view: 60
   orthographic: 1
-  orthographic size: 5
+  orthographic size: 10
   m_Depth: -1
   m_CullingMask:
     serializedVersion: 2
@@ -287,11 +287,12 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1687507031910534027}
-  - component: {fileID: 1939561413329332201}
   - component: {fileID: 827689772067308929}
   - component: {fileID: 3407132856795515047}
   - component: {fileID: 6923111324919161695}
   - component: {fileID: 3883065017581179876}
+  - component: {fileID: 4328647993495136546}
+  - component: {fileID: 865050014693101477}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -317,25 +318,6 @@ Transform:
   - {fileID: 3655525811777326942}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &1939561413329332201
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9061747215297634633}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a68c6a524e65c5546981b19608f3e035, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  moveSpeed: 20
-  jumpForce: 15
-  groundCheck: {fileID: 3655525811777326942}
-  groundCheckRadius: 0.1
-  groundMask:
-    serializedVersion: 2
-    m_Bits: 64
 --- !u!50 &827689772067308929
 Rigidbody2D:
   serializedVersion: 5
@@ -350,7 +332,7 @@ Rigidbody2D:
   m_UseAutoMass: 0
   m_Mass: 1
   m_LinearDamping: 0
-  m_AngularDamping: 0.05
+  m_AngularDamping: 0.5
   m_GravityScale: 1
   m_Material: {fileID: 0}
   m_IncludeLayers:
@@ -427,3 +409,40 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   SceneName: Rhys_Bellwood_15FA2405034_HFGE1181_FA1 scene1
+--- !u!114 &4328647993495136546
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9061747215297634633}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 519bf1c06bfa7c84ab763b4d177c9887, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  spriteRenderer: {fileID: 0}
+  invulnerableDuration: 2
+  blinkInterval: 0.1
+  state: 0
+  hearts: 3
+  maxHearts: 3
+--- !u!114 &865050014693101477
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9061747215297634633}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 274f911b7617e2d4d8697f2129b921e6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  moveSpeed: 5
+  jumpForce: 5
+  groundCheck: {fileID: 3655525811777326942}
+  groundCheckRadius: 0.1
+  groundMask:
+    serializedVersion: 2
+    m_Bits: 64
